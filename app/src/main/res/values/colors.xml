@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mint_green">#98D8B1</color>
+    <color name="dark_charcoal">#1C1C1C</color>
+    <color name="deep_dark">#121212</color>
+    <color name="dark_teal">#00664F</color>
+    <color name="muted_gray">#808080</color>
+    <color name="input_background">#1E1E1E</color>
+    <color name="ledger_header">#F5F5F5</color>
+    <color name="ledger_sigma">#E3F2FD</color>
+    <color name="ledger_border">#DDDDDD</color>
+    <color name="score_positive">#2E7D32</color>
+    <color name="score_negative">#C62828</color>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_player_item"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="4dp">
+
+    <TextView
+        android:id="@+id/tv_player_index"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:textColor="@color/muted_gray"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="01"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="24dp"
+        android:background="#333333" />
+
+    <EditText
+        android:id="@+id/et_player_name"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:autofillHints="name"
+        android:background="@null"
+        android:inputType="textPersonName"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textColor="@color/white"
+        android:textColorHint="@color/muted_gray"
+        android:textSize="16sp"
+        tools:hint="Player 1 Name"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+</LinearLayout>

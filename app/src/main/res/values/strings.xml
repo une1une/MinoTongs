@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Mino Tongs</string>
+    <string name="title_app">MINO TONGS</string>
+    <string name="title_score">Score</string>
+    <string name="title_payouts">Payouts</string>
+    <string name="title_players">Players</string>
+    <string name="title_logs">Logs</string>
+    <string name="create_match">Create a new billiard match</string>
+    <string name="desc_settings">Settings</string>
+    <string name="desc_add_match">Add Match</string>
+    <string name="msg_settings_clicked">Settings Clicked</string>
+
+    <string name="setup_header">Start New Billiard Match</string>
+    <string name="setup_sub_header">Configure your session parameters below.</string>
+    <string name="label_match_date">MATCH DATE</string>
+    <string name="label_num_players">NUMBER OF PLAYERS</string>
+    <string name="label_bet_amount">BET AMOUNT</string>
+    <string name="label_tongs_fee">TONGS / FEE</string>
+    <string name="label_player_rosters">PLAYER ROSTERS</string>
+    <string name="ready_to_play_title">Ready to play?</string>
+    <string name="ready_to_play_desc">Ensure all players are listed correctly. The ₱10 table fee will be automatically deducted from the winner\'s pool.</string>
+    <string name="btn_start_save">Start &amp; Save Match</string>
+    <string name="suffix_peso">₱</string>
+
+    <string name="default_date">07/04/2026</string>
+    <string name="default_num_players">6 Players</string>
+    <string name="default_bet_amount">20</string>
+    <string name="default_tongs_fee">10</string>
+    <string name="hint_player_name">Player %1$d Name</string>
+</resources>
